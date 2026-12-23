@@ -41,11 +41,12 @@
 
 
 
-Welcome, You are my
-
-![Visitor Count](https://count.getloli.com/@fxmaoyuzzz-github-profile?theme=3d-num&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
-
-visitor, Thank You! 🎉🎉
+<p align="center">
+  Welcome! You are my<br>
+  <img src="https://count.getloli.com/@fxmaoyuzzz-github-profile?theme=3d-num&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Visitor Count"/>
+  <br>
+  visitor. Thank you! 🎉🎉
+</p>
 
 
 
