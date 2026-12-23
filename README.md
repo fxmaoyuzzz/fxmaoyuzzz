@@ -39,14 +39,15 @@
   [![RAG][badge-rag]][blog]
   [![Chroma][badge-chroma]][blog]
 
-<!--
-原访客计数与统计卡片暂时无法加载，恢复后可去掉这段注释。
 
-Welcome, You are my [![Visitor Count](https://profile-counter.deno.dev/fxmaoyuzzz/count.svg)](https://github.com/fxmaoyuzzz/fxmaoyuzzz.github.io) visitor, Thank You!🎉🎉
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=fxmaoyuzzz&amp;layout=compact" height="137" alt="Most used languages">
-<img src="https://github-readme-stats.shion.dev/api?username=fxmaoyuzzz&amp;hide_title=true&amp;hide_border=true&amp;show_icons=true&amp;line_height=21&amp;theme=omni" height="137" alt="GitHub stats">
--->
+Welcome, You are my
+
+![Visitor Count](https://count.getloli.com/@fxmaoyuzzz-github-profile?theme=3d-num&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
+
+visitor, Thank You! 🎉🎉
+
+
 
 ## 🔥 My projects
 
